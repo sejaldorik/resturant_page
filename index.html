@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Indulge in a premium dining experience at Royal Spice Restaurant. Savor authentic culinary fusion, signature butter chicken, lamb biryani, and custom mocktails in a luxurious ambiance.">
+    <title>Royal Spice Restaurant | Authentic Flavors & Fine Dining</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/paneer_tikka.png">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="main-header" id="header">
+        <div class="container header-container">
+            <a href="#home" class="logo">
+                <span class="gold-txt">Royal</span> Spice
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#menu" class="nav-link">Menu</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="btn btn-gold btn-book-trigger">Book a Table</button>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Home Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-bg" style="background-image: linear-gradient(rgba(11, 11, 11, 0.75), rgba(11, 11, 11, 0.85)), url('assets/hero_food.png');"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-subtitle gold-txt">Est. 2012 • Premium Fine Dining</span>
+                <h1 class="hero-title">Experience the Taste of <span class="gold-txt text-reveal">Authentic Flavors</span></h1>
+                <p class="hero-description">
+                    Welcome to Royal Spice, where culinary tradition meets contemporary refinement. Every dish is a masterfully curated symphony of hand-ground spices and organic ingredients, crafted to deliver an unforgettable dining experience.
+                </p>
+                <div class="hero-ctas">
+                    <button class="btn btn-gold btn-book-trigger"><i class="fa-solid fa-calendar-check"></i> Reserve a Table</button>
+                    <a href="#menu" class="btn btn-outline"><i class="fa-solid fa-utensils"></i> Explore Menu</a>
+                </div>
+            </div>
+            
+            <!-- Quick highlight badges -->
+            <div class="hero-badges">
+                <div class="badge-card">
+                    <i class="fa-solid fa-award gold-txt"></i>
+                    <h4>Award Winning</h4>
+                    <p>Michelin Star standard chefs</p>
+                </div>
+                <div class="badge-card">
+                    <i class="fa-solid fa-leaf gold-txt"></i>
+                    <h4>100% Organic</h4>
+                    <p>Fresh handpicked spices</p>
+                </div>
+                <div class="badge-card">
+                    <i class="fa-solid fa-wine-glass gold-txt"></i>
+                    <h4>Fine Ambiance</h4>
+                    <p>Elegant royal dining setup</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <a href="#about" class="scroll-down-indicator" aria-label="Scroll Down">
+            <span class="mouse-icon">
+                <span class="wheel"></span>
+            </span>
+        </a>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="about-section section-padding" id="about">
+        <div class="container">
+            <div class="grid grid-2">
+                <div class="about-image-wrapper reveal-item">
+                    <div class="main-img-box">
+                        <img src="assets/chef_plating.png" alt="Royal Spice Executive Chef Plating Gourmet Dish" class="about-main-img">
+                    </div>
+                    <div class="experience-badge">
+                        <span class="years gold-txt">14+</span>
+                        <span class="text">Years of Culinary Excellence</span>
+                    </div>
+                </div>
+                <div class="about-content reveal-item">
+                    <span class="section-subtitle gold-txt">Our Story</span>
+                    <h2 class="section-title">A Legacy of Culinary Artistry and Spice Craft</h2>
+                    <p class="about-text-lead">
+                        For over a decade, Royal Spice has stood as a beacon of luxury fusion gastronomy in New York, captivating the palates of critics and food lovers alike.
+                    </p>
+                    <p class="about-text-body">
+                        Our journey began with a simple yet ambitious goal: to elevate the intricate flavor profiles of authentic spice heritages onto the global fine dining stage. We select only the highest grade of spices from organic reserves, blending traditional wood-fire clay oven techniques with contemporary culinary innovation.
+                    </p>
+                    <div class="chef-quote">
+                        <p class="quote-text">"Cooking is a form of alchemy. We don't just feed the body; we ignite the senses through custom spice symphonies."</p>
+                        <div class="chef-signature">
+                            <span class="chef-name">— Chef Vikram Singh</span>
+                            <span class="chef-title">Executive Chef & Founder</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section section-padding" id="menu">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle gold-txt">Gastronomic Selection</span>
+                <h2 class="section-title">Our Signature Menu</h2>
+                <p class="section-lead">Explore a curated menu featuring premium local produce, signature house-ground spices, and stunning presentations.</p>
+            </div>
+
+            <!-- Menu Filter Categories -->
+            <div class="menu-filters">
+                <button class="filter-btn active" data-category="all">All Creations</button>
+                <button class="filter-btn" data-category="starters">Starters</button>
+                <button class="filter-btn" data-category="mains">Main Course</button>
+                <button class="filter-btn" data-category="desserts">Desserts</button>
+                <button class="filter-btn" data-category="beverages">Beverages</button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid">
+                
+                <!-- Starters 1 -->
+                <div class="menu-item-card reveal-item" data-category="starters">
+                    <div class="menu-item-img-box">
+                        <img src="assets/paneer_tikka.png" alt="Truffle Paneer Tikka">
+                        <span class="menu-tag gold-bg">Chef's Special</span>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Truffle Paneer Tikka</h3>
+                            <span class="menu-item-price">$18</span>
+                        </div>
+                        <p class="menu-item-description">Succulent, farm-fresh cottage cheese cubes infused with aromatic white truffle oil, roasted in our traditional clay oven, served with a refreshing mint-coriander gel.</p>
+                        <div class="menu-item-footer">
+                            <span class="food-label"><i class="fa-solid fa-leaf text-success"></i> Vegetarian</span>
+                            <button class="btn-item-action btn-book-trigger">Order/Reserve</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Starters 2 -->
+                <div class="menu-item-card reveal-item" data-category="starters">
+                    <div class="menu-item-img-box">
+                        <!-- Use hero_food or fallback as a premium starter visual since we didn't generate lamb kebabs -->
+                        <img src="assets/hero_food.png" alt="Spiced Lamb Kebabs">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Spiced Lamb Kebabs</h3>
+                            <span class="menu-item-price">$20</span>
+                        </div>
+                        <p class="menu-item-description">Minced, grass-fed organic lamb skewers seasoned with cinnamon, roasted cloves, and fresh mint leaves, flame-grilled and served with a garlic-chili labneh.</p>
+                        <div class="menu-item-footer">
+                            <span class="food-label"><i class="fa-solid fa-drumstick-bite text-warning"></i> Signature</span>
+                            <button class="btn-item-action btn-book-trigger">Order/Reserve</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mains 1 -->
+                <div class="menu-item-card reveal-item" data-category="mains">
+                    <div class="menu-item-img-box">
+                        <img src="assets/butter_chicken.png" alt="Saffron Butter Chicken">
+                        <span class="menu-tag red-bg">Best Seller</span>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Saffron Butter Chicken</h3>
+                            <span class="menu-item-price">$28</span>
+                        </div>
+                        <p class="menu-item-description">Charcoal-grilled tandoori chicken cooked in a velvety tomato-cashew reduction, infused with rich Kashmiri saffron strands and organic farm-churned butter.</p>
+                        <div class="menu-item-footer">
+                            <span class="food-label"><i class="fa-solid fa-circle-radiation text-danger"></i> Rich/Creamy</span>
+                            <button class="btn-item-action btn-book-trigger">Order/Reserve</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mains 2 -->
+                <div class="menu-item-card reveal-item" data-category="mains">
+                    <div class="menu-item-img-box">
+                        <img src="assets/hero_food.png" alt="Royal Lamb Biryani">
+                        <span class="menu-tag gold-bg">Royal Classic</span>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Royal Lamb Biryani</h3>
+                            <span class="menu-item-price">$32</span>
+                        </div>
+                        <p class="menu-item-description">Slow-cooked aromatic basmati rice layered with double-marinated tender lamb shank, saffron water, caramelized onions, fresh mint, cooked in a sealed copper pot.</p>
+                        <div class="menu-item-footer">
+                            <span class="food-label"><i class="fa-solid fa-hotdog text-warning"></i> Traditional</span>
+                            <button class="btn-item-action btn-book-trigger">Order/Reserve</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mains 3 -->
+                <div class="menu-item-card reveal-item" data-category="mains">
+                    <div class="menu-item-img-box">
+                        <img src="assets/hero_food.png" alt="Grilled Herb Salmon">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Grilled Herb Salmon</h3>
+                            <span class="menu-item-price">$30</span>
+                        </div>
+                        <p class="menu-item-description">Pan-seared Atlantic salmon fillet, rubbed with exotic citrus spices and fresh dill, served over roasted baby potatoes and a luxurious white wine lemon-butter emulsion.</p>
+                        <div class="menu-item-footer">
+                            <span class="food-label"><i class="fa-solid fa-fish text-info"></i> Seafood</span>
+                            <button class="btn-item-action btn-book-trigger">Order/Reserve</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desserts 1 -->
+                <div class="menu-item-card reveal-item" data-category="desserts">
+                    <div class="menu-item-img-box">
+                        <img src="assets/lava_cake.png" alt="Chocolate Lava Cake">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Chocolate Lava Cake</h3>
+                            <span class="menu-item-price">$14</span>
+                        </div>
+                        <p class="menu-item-description">Dark Belgian chocolate sponge cake with an intensely molten liquid core, served with fresh raspberry reduction and Madagascar vanilla bean gelato.</p>
+                        <div class="menu-item-footer">
+                            <span class="food-label"><i class="fa-solid fa-cookie-bite text-warning"></i> Warm Dessert</span>
+                            <button class="btn-item-action btn-book-trigger">Order/Reserve</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desserts 2 -->
+                <div class="menu-item-card reveal-item" data-category="desserts">
+                    <div class="menu-item-img-box">
+                        <img src="assets/lava_cake.png" alt="Mango Cheesecake">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Mango Cheesecake</h3>
+                            <span class="menu-item-price">$12</span>
+                        </div>
+                        <p class="menu-item-description">Velvety cardamom-spiced cream cheese batter on a buttery biscuit base, topped with a vibrant sweet Alphonso mango coulis glaze and micro-mint.</p>
+                        <div class="menu-item-footer">
+                            <span class="food-label"><i class="fa-solid fa-ice-cream text-warning"></i> Cold Dessert</span>
+                            <button class="btn-item-action btn-book-trigger">Order/Reserve</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Beverages 1 -->
+                <div class="menu-item-card reveal-item" data-category="beverages">
+                    <div class="menu-item-img-box">
+                        <img src="assets/spiced_mocktail.png" alt="Signature Mocktails">
+                        <span class="menu-tag gold-bg">Refreshing</span>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Signature Mocktails</h3>
+                            <span class="menu-item-price">$10</span>
+                        </div>
+                        <p class="menu-item-description">Bespoke combinations of fresh cold-pressed seasonal fruits, house-crafted botanical syrups, star anise infusion, and soda water, served over artisanal ice.</p>
+                        <div class="menu-item-footer">
+                            <span class="food-label"><i class="fa-solid fa-glass-water text-primary"></i> House Botanical</span>
+                            <button class="btn-item-action btn-book-trigger">Order/Reserve</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Beverages 2 -->
+                <div class="menu-item-card reveal-item" data-category="beverages">
+                    <div class="menu-item-img-box">
+                        <img src="assets/spiced_mocktail.png" alt="Premium Coffee Selection">
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Premium Coffee Selection</h3>
+                            <span class="menu-item-price">$8</span>
+                        </div>
+                        <p class="menu-item-description">Single-origin organic espresso beans, roasted to medium body. Includes our specialty cardamon cold brew, double shots, and cinnamon spiced macchiatos.</p>
+                        <div class="menu-item-footer">
+                            <span class="food-label"><i class="fa-solid fa-mug-hot text-warning"></i> Caffeine Craft</span>
+                            <button class="btn-item-action btn-book-trigger">Order/Reserve</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section section-padding" id="services">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle gold-txt">Luxury Offerings</span>
+                <h2 class="section-title">Our Premium Services</h2>
+                <p class="section-lead">We extend our passion for culinary excellence and hospitality beyond our dining tables to create extraordinary moments.</p>
+            </div>
+
+            <div class="services-grid">
+                
+                <!-- Dine-In -->
+                <div class="service-card reveal-item">
+                    <div class="service-icon-wrapper">
+                        <i class="fa-solid fa-utensils"></i>
+                    </div>
+                    <h3>Luxury Dine-In</h3>
+                    <p>Immerse yourself in a royal ambience styled with golden paneling, cozy dark leather booths, soft jazz music, and dedicated personalized tableside service.</p>
+                </div>
+
+                <!-- Online Ordering -->
+                <div class="service-card reveal-item">
+                    <div class="service-icon-wrapper">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                    </div>
+                    <h3>Online Ordering</h3>
+                    <p>Access our full signature menu digitally. Customize spices, secure checkout, and schedule swift curbside collections or contactless pick-ups.</p>
+                </div>
+
+                <!-- Home Delivery -->
+                <div class="service-card reveal-item">
+                    <div class="service-icon-wrapper">
+                        <i class="fa-solid fa-motorcycle"></i>
+                    </div>
+                    <h3>Home Delivery</h3>
+                    <p>Delivered hot and fresh. We use advanced temperature-controlled packaging boxes to preserve flavor and textures directly to your doorstep.</p>
+                </div>
+
+                <!-- Catering -->
+                <div class="service-card reveal-item">
+                    <div class="service-icon-wrapper">
+                        <i class="fa-solid fa-champagne-glasses"></i>
+                    </div>
+                    <h3>Bespoke Catering</h3>
+                    <p>From private corporate galas to grand weddings, we build customized buffet menus, tandoor live stations, and elegant cocktail bars for any scale.</p>
+                </div>
+
+                <!-- Private Events -->
+                <div class="service-card reveal-item">
+                    <div class="service-icon-wrapper">
+                        <i class="fa-solid fa-door-closed"></i>
+                    </div>
+                    <h3>Private Events</h3>
+                    <p>Host business meetings, birthdays, or family milestones in our soundproofed, luxury private dining halls featuring custom menu curation.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section section-padding" id="gallery">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle gold-txt">Visual Journey</span>
+                <h2 class="section-title">Inside Royal Spice</h2>
+                <p class="section-lead">A glimpse into our visual culinary masterpieces, dedicated chefs, and ambient luxury dining space.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item reveal-item">
+                    <img src="assets/hero_food.png" alt="Royal Spice Signature Dish Plating">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-expand"></i>
+                        <span>Signature Plate</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-item">
+                    <img src="assets/chef_plating.png" alt="Chef Preparing Dish In Kitchen">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-expand"></i>
+                        <span>Culinary Craft</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-item">
+                    <img src="assets/paneer_tikka.png" alt="Truffle Paneer Tikka presentation">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-expand"></i>
+                        <span>Truffle Paneer Tikka</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-item">
+                    <!-- Premium restaurant interior image -->
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Royal Spice Restaurant Luxury Dining Hall">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-expand"></i>
+                        <span>Dining Hall Ambiance</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-item">
+                    <img src="assets/butter_chicken.png" alt="Butter Chicken serving presentation">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-expand"></i>
+                        <span>Saffron Butter Chicken</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal-item">
+                    <img src="assets/spiced_mocktail.png" alt="Gourmet Spiced Cocktail glass display">
+                    <div class="gallery-overlay">
+                        <i class="fa-solid fa-expand"></i>
+                        <span>Signature Botanical Sips</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section section-padding" id="testimonials">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle gold-txt">Guest Reflections</span>
+                <h2 class="section-title">What Our Guests Say</h2>
+                <p class="section-lead">Read reviews and feedback from food critics, culinary enthusiasts, and loyal patrons.</p>
+            </div>
+
+            <div class="testimonials-carousel-wrapper">
+                <div class="testimonials-carousel" id="testimonialsCarousel">
+                    
+                    <!-- Slide 1 -->
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-text">"The Saffron Butter Chicken was absolutely divine. The complex flavor profiling and subtle sweet-spice balance is unmatched. The gold accents in the decor really complement the fine-dining feel."</p>
+                        <div class="user-info">
+                            <div class="user-details">
+                                <h4>Marcus Sterling</h4>
+                                <span>Michelin Guide Reviewer</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-text">"An absolute gem. The Truffle Paneer Tikka was beautifully roasted, and the smokiness of the tandoor was perfectly balanced by the truffle oil. Exceptional service and gorgeous ambiance."</p>
+                        <div class="user-info">
+                            <div class="user-details">
+                                <h4>Samantha Hayes</h4>
+                                <span>Gastronomy Food Blogger</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-text">"Royal Spice is our go-to for corporate dinners. Their private dining rooms are elegant, the staff is highly professional, and the Royal Lamb Biryani is simply legendary."</p>
+                        <div class="user-info">
+                            <div class="user-details">
+                                <h4>David Reynolds</h4>
+                                <span>VP, Reynolds Global</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Carousel Controls -->
+                <div class="carousel-dots" id="carouselDots">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                    <span class="dot" data-index="2"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Reservation Section -->
+    <section class="contact-section section-padding" id="contact">
+        <div class="container">
+            <div class="grid grid-2">
+                
+                <!-- Contact Info Column -->
+                <div class="contact-info reveal-item">
+                    <span class="section-subtitle gold-txt">Visit Us</span>
+                    <h2 class="section-title">Plan Your Visit</h2>
+                    <p class="contact-lead-desc">Whether hosting a family celebration, booking an intimate table, or asking about event catering, we are here to assist.</p>
+                    
+                    <div class="info-links">
+                        <div class="info-link-item">
+                            <div class="icon-box"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="text-box">
+                                <h4>Address</h4>
+                                <p>Royal Spice Restaurant, 101 Royal Spice Boulevard, New York, NY 10001</p>
+                            </div>
+                        </div>
+                        <div class="info-link-item">
+                            <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
+                            <div class="text-box">
+                                <h4>Phone Number</h4>
+                                <p><a href="tel:+15551234567" class="accent-link">+1 (555) 123-4567</a></p>
+                            </div>
+                        </div>
+                        <div class="info-link-item">
+                            <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
+                            <div class="text-box">
+                                <h4>Email Enquiries</h4>
+                                <p><a href="mailto:reservations@royalspice.com" class="accent-link">reservations@royalspice.com</a></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Opening Hours Grid -->
+                    <div class="opening-hours-box">
+                        <h3><i class="fa-regular fa-clock gold-txt"></i> Opening Hours</h3>
+                        <div class="hours-row">
+                            <span>Monday - Thursday</span>
+                            <span>12:00 PM - 10:00 PM</span>
+                        </div>
+                        <div class="hours-row">
+                            <span>Friday - Saturday</span>
+                            <span>12:00 PM - 11:00 PM</span>
+                        </div>
+                        <div class="hours-row">
+                            <span>Sunday</span>
+                            <span>1:00 PM - 9:00 PM</span>
+                        </div>
+                    </div>
+
+                    <!-- Google Maps Integration with Custom Dark Styler -->
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.428258359765!2d-73.9904232!3d40.7511476!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1691234567890!5m2!1sen!2sus" 
+                            width="100%" 
+                            height="250" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Royal Spice Google Maps Location">
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Reservation Form Column -->
+                <div class="contact-form-wrapper reveal-item">
+                    <div class="glass-form-card">
+                        <h3>Book Your Experience</h3>
+                        <p>Lock in your preferred slot instantly. For groups larger than 8, please contact our support line directly.</p>
+                        
+                        <form id="contactReservationForm" class="booking-form">
+                            <div class="form-group-row">
+                                <div class="form-control-wrapper">
+                                    <label for="formName">Full Name</label>
+                                    <input type="text" id="formName" placeholder="Your Name" required>
+                                </div>
+                                <div class="form-control-wrapper">
+                                    <label for="formPhone">Phone Number</label>
+                                    <input type="tel" id="formPhone" placeholder="(555) 000-0000" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group-row">
+                                <div class="form-control-wrapper">
+                                    <label for="formEmail">Email Address</label>
+                                    <input type="email" id="formEmail" placeholder="email@address.com" required>
+                                </div>
+                                <div class="form-control-wrapper">
+                                    <label for="formGuests">Guests Count</label>
+                                    <select id="formGuests" required>
+                                        <option value="" disabled selected>Select Guests</option>
+                                        <option value="1">1 Guest</option>
+                                        <option value="2">2 Guests</option>
+                                        <option value="3">3 Guests</option>
+                                        <option value="4">4 Guests</option>
+                                        <option value="5">5 Guests</option>
+                                        <option value="6">6 Guests</option>
+                                        <option value="7">7 Guests</option>
+                                        <option value="8+">8+ Guests (Contact us)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group-row">
+                                <div class="form-control-wrapper">
+                                    <label for="formDate">Booking Date</label>
+                                    <input type="date" id="formDate" required>
+                                </div>
+                                <div class="form-control-wrapper">
+                                    <label for="formTime">Select Time</label>
+                                    <select id="formTime" required>
+                                        <option value="" disabled selected>Select Time</option>
+                                        <option value="12:00 PM">12:00 PM (Lunch)</option>
+                                        <option value="1:00 PM">1:00 PM (Lunch)</option>
+                                        <option value="2:00 PM">2:00 PM (Lunch)</option>
+                                        <option value="5:30 PM">5:30 PM (Dinner)</option>
+                                        <option value="6:00 PM">6:00 PM (Dinner)</option>
+                                        <option value="7:00 PM">7:00 PM (Dinner)</option>
+                                        <option value="8:00 PM">8:00 PM (Dinner)</option>
+                                        <option value="9:00 PM">9:00 PM (Dinner)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-control-wrapper">
+                                <label for="formNotes">Special Requests (Optional)</label>
+                                <textarea id="formNotes" rows="3" placeholder="Dietary restrictions, anniversary, window table, etc."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-gold btn-full">Submit Reservation</button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <h3><span class="gold-txt">Royal</span> Spice</h3>
+                <p>Bringing you the finest culinary blends of spice heritages in a royal atmosphere. Reserve your table today for a memorable dine-in experience.</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Yelp"><i class="fa-brands fa-yelp"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#menu">Our Menu</a></li>
+                    <li><a href="#services">Our Services</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Get In Touch</h4>
+                <p><i class="fa-solid fa-location-dot gold-txt"></i> 101 Royal Spice Blvd, NY 10001</p>
+                <p><i class="fa-solid fa-phone gold-txt"></i> +1 (555) 123-4567</p>
+                <p><i class="fa-solid fa-envelope gold-txt"></i> reservations@royalspice.com</p>
+            </div>
+
+            <div class="footer-newsletter">
+                <h4>Newsletter</h4>
+                <p>Subscribe to receive special culinary updates, tasting menu invites, and seasonal discounts.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Your Email Address" required aria-label="Email Address">
+                    <button type="submit" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p>&copy; 2026 Royal Spice Restaurant. All Rights Reserved.</p>
+                <p>Designed with luxury aesthetics &bull; Fully Responsive</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Table Booking Modal Overlay -->
+    <div class="booking-modal-overlay" id="bookingModalOverlay">
+        <div class="booking-modal-card">
+            <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close Modal">&times;</button>
+            <div class="modal-header">
+                <h3>Reserve Your Table</h3>
+                <p>Confirm booking particulars to guarantee your premium table.</p>
+            </div>
+            <form id="modalReservationForm" class="booking-form">
+                <!-- Identical booking fields for redundancy -->
+                <div class="form-group-row">
+                    <div class="form-control-wrapper">
+                        <label for="modalName">Full Name</label>
+                        <input type="text" id="modalName" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-control-wrapper">
+                        <label for="modalPhone">Phone Number</label>
+                        <input type="tel" id="modalPhone" placeholder="(555) 000-0000" required>
+                    </div>
+                </div>
+
+                <div class="form-group-row">
+                    <div class="form-control-wrapper">
+                        <label for="modalEmail">Email Address</label>
+                        <input type="email" id="modalEmail" placeholder="email@address.com" required>
+                    </div>
+                    <div class="form-control-wrapper">
+                        <label for="modalGuests">Guests</label>
+                        <select id="modalGuests" required>
+                            <option value="" disabled selected>Select Guests</option>
+                            <option value="1">1 Guest</option>
+                            <option value="2">2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5">5 Guests</option>
+                            <option value="6">6 Guests</option>
+                            <option value="7">7 Guests</option>
+                            <option value="8+">8+ Guests (Contact us)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group-row">
+                    <div class="form-control-wrapper">
+                        <label for="modalDate">Booking Date</label>
+                        <input type="date" id="modalDate" required>
+                    </div>
+                    <div class="form-control-wrapper">
+                        <label for="modalTime">Select Time</label>
+                        <select id="modalTime" required>
+                            <option value="" disabled selected>Select Time</option>
+                            <option value="12:00 PM">12:00 PM (Lunch)</option>
+                            <option value="1:00 PM">1:00 PM (Lunch)</option>
+                            <option value="2:00 PM">2:00 PM (Lunch)</option>
+                            <option value="5:30 PM">5:30 PM (Dinner)</option>
+                            <option value="6:00 PM">6:00 PM (Dinner)</option>
+                            <option value="7:00 PM">7:00 PM (Dinner)</option>
+                            <option value="8:00 PM">8:00 PM (Dinner)</option>
+                            <option value="9:00 PM">9:00 PM (Dinner)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-control-wrapper">
+                    <label for="modalNotes">Special Requests (Optional)</label>
+                    <textarea id="modalNotes" rows="2" placeholder="Dietary restrictions, table choice, etc."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-gold btn-full">Secure Reservation</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Lightbox Fullscreen Gallery Modal -->
+    <div class="lightbox-overlay" id="lightboxOverlay">
+        <button class="lightbox-close-btn" id="lightboxCloseBtn" aria-label="Close Lightbox">&times;</button>
+        <button class="lightbox-nav-btn prev-btn" id="lightboxPrevBtn" aria-label="Previous Image"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="lightbox-content-box">
+            <img src="" alt="" id="lightboxImage">
+            <p id="lightboxCaption" class="lightbox-caption"></p>
+        </div>
+        <button class="lightbox-nav-btn next-btn" id="lightboxNextBtn" aria-label="Next Image"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <!-- Success Confirmation Overlay -->
+    <div class="success-overlay" id="successOverlay">
+        <div class="success-card">
+            <div class="success-checkmark-circle">
+                <div class="success-checkmark-stem"></div>
+                <div class="success-checkmark-kick"></div>
+            </div>
+            <h3>Reservation Successful!</h3>
+            <p>Your table booking request has been securely received. A confirmation email and calendar invite has been sent to your address.</p>
+            <p class="gold-txt" id="successSummaryDetails"></p>
+            <button class="btn btn-gold" id="successCloseBtn">Close</button>
+        </div>
+    </div>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
